@@ -1,0 +1,32 @@
+{
+  "results": [
+    {
+      "test": "Kamera drehen und kamerarelativ bewegen",
+      "passed": true,
+      "from": [
+        0,
+        0,
+        2
+      ],
+      "to": [
+        -2.58509303432818,
+        0,
+        0.5171397167657904
+      ]
+    },
+    {
+      "test": "Touch-Steuerung im mobilen Viewport sichtbar",
+      "passed": true
+    },
+    {
+      "test": "Bewegen mit dem Touch-Stick",
+      "passed": true
+    },
+    {
+      "test": "Touch-Sprung und Landung",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "device": "Emulierter mobiler Chrome-Viewport; kein physisches Smartphone"
+}

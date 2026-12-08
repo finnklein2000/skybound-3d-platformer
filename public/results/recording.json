@@ -1,0 +1,9 @@
+{
+  "file": "public/results/skyforge-gameplay.webm",
+  "frames": 95,
+  "durationSeconds": 31.749140977859497,
+  "unedited": true,
+  "audio": false,
+  "method": "Originale Chrome-Compositor-Frames mit unveränderten Aufnahmezeitstempeln; anschließend als WebM codiert",
+  "reason": "Die Live-Aufnahme brach wegen Encoder-Rückstand ab. Die direkte Bildschirmaufnahme meldete eine beendete Sitzung."
+}

@@ -1,0 +1,581 @@
+{
+  "passed": true,
+  "state": {
+    "hearts": 3,
+    "coins": 18,
+    "total": 18,
+    "checkpoint": 2,
+    "time": 32.983333333332745,
+    "deaths": 5,
+    "mode": "win",
+    "position": [
+      5.942753411226943,
+      3.2,
+      -102.20709135822258
+    ],
+    "grounded": true,
+    "velocity": [
+      -8.6064139873906e-8,
+      0,
+      -3.9571842407316833
+    ],
+    "quality": "light",
+    "platforms": [
+      {
+        "x": 0,
+        "z": 4,
+        "top": 0,
+        "width": 5.8,
+        "depth": 26
+      },
+      {
+        "x": 0,
+        "z": -13,
+        "top": 0.25,
+        "radius": 1.45
+      },
+      {
+        "x": 3.2,
+        "z": -18,
+        "top": 0.8,
+        "radius": 1.45
+      },
+      {
+        "x": 6.8,
+        "z": -22.7,
+        "top": 1.3,
+        "radius": 1.45
+      },
+      {
+        "x": 12,
+        "z": -29,
+        "top": 1.3,
+        "radius": 6.5
+      },
+      {
+        "x": 24,
+        "z": -29,
+        "top": 1.3,
+        "radius": 9.5
+      },
+      {
+        "x": 12,
+        "z": -40,
+        "top": 1.3,
+        "width": 3.4,
+        "depth": 12
+      },
+      {
+        "x": 9,
+        "z": -49.8,
+        "top": 1.65,
+        "radius": 1.45
+      },
+      {
+        "x": 5,
+        "z": -54.2,
+        "top": 2,
+        "radius": 1.45
+      },
+      {
+        "x": 3,
+        "z": -59.2,
+        "top": 2.4,
+        "radius": 1.45
+      },
+      {
+        "x": 4,
+        "z": -67,
+        "top": 2.4,
+        "radius": 5.8
+      },
+      {
+        "x": 4,
+        "z": -79,
+        "top": 2.4,
+        "width": 3.5,
+        "depth": 15
+      },
+      {
+        "x": 5.002933691024846,
+        "z": -90.4,
+        "top": 2.7,
+        "radius": 1.65,
+        "moving": true,
+        "baseX": 4,
+        "deltaX": -0.015700375041210357
+      },
+      {
+        "x": 6,
+        "z": -96,
+        "top": 3.2,
+        "radius": 1.5
+      },
+      {
+        "x": 6,
+        "z": -103,
+        "top": 3.2,
+        "radius": 4.8
+      }
+    ]
+  },
+  "log": [
+    {
+      "step": "Weg nach 0, -8.1",
+      "position": [
+        0,
+        0,
+        -8.004701697865881
+      ],
+      "coins": 2,
+      "checkpoint": 0
+    },
+    {
+      "section": 1,
+      "attempt": 1,
+      "retry": "Sturz bei Sprung nach 0, -13",
+      "position": [
+        0,
+        0.16972222222222222,
+        -8.04546275586703
+      ]
+    },
+    {
+      "step": "Weg nach 0, -8.1",
+      "position": [
+        0,
+        0,
+        -8.004701697865881
+      ],
+      "coins": 2,
+      "checkpoint": 0
+    },
+    {
+      "section": 1,
+      "attempt": 2,
+      "retry": "Sturz bei Sprung nach 0, -13",
+      "position": [
+        0,
+        0.3325,
+        -8.096947125873491
+      ]
+    },
+    {
+      "step": "Weg nach 0, -8.1",
+      "position": [
+        0,
+        0,
+        -8.004701697865881
+      ],
+      "coins": 2,
+      "checkpoint": 0
+    },
+    {
+      "step": "Sprung nach 0, -13",
+      "position": [
+        0,
+        0.25,
+        -13.136666426113155
+      ],
+      "coins": 3,
+      "checkpoint": 0
+    },
+    {
+      "step": "Weg nach 0.45, -13.7",
+      "position": [
+        0.42230857154270873,
+        0.25,
+        -13.605977532650714
+      ],
+      "coins": 3,
+      "checkpoint": 0
+    },
+    {
+      "step": "Sprung nach 3.2, -18",
+      "position": [
+        3.160905887755488,
+        0.8,
+        -17.902486887143304
+      ],
+      "coins": 4,
+      "checkpoint": 0
+    },
+    {
+      "step": "Weg nach 3.8, -18.75",
+      "position": [
+        3.7269606061480265,
+        0.8,
+        -18.59145503898822
+      ],
+      "coins": 4,
+      "checkpoint": 0
+    },
+    {
+      "step": "Sprung nach 6.8, -22.7",
+      "position": [
+        6.778652433889516,
+        1.3,
+        -22.645232577627578
+      ],
+      "coins": 5,
+      "checkpoint": 0
+    },
+    {
+      "step": "Weg nach 7.35, -23.55",
+      "position": [
+        7.329265805156013,
+        1.3,
+        -23.353170231051408
+      ],
+      "coins": 5,
+      "checkpoint": 0
+    },
+    {
+      "step": "Sprung nach 10, -27",
+      "position": [
+        10.043655582730832,
+        1.3,
+        -27.080579979371098
+      ],
+      "coins": 5,
+      "checkpoint": 1
+    },
+    {
+      "step": "Weg nach 11, -29",
+      "position": [
+        11.050344131273302,
+        1.3,
+        -28.965812721732696
+      ],
+      "coins": 6,
+      "checkpoint": 1
+    },
+    {
+      "section": 1,
+      "passed": true,
+      "attempt": 3
+    },
+    {
+      "step": "Weg nach 12, -34",
+      "position": [
+        12.026424401543451,
+        1.3,
+        -33.861247333107784
+      ],
+      "coins": 7,
+      "checkpoint": 1
+    },
+    {
+      "step": "Weg nach 12, -38",
+      "position": [
+        11.962114240782205,
+        1.3,
+        -37.89552513584136
+      ],
+      "coins": 8,
+      "checkpoint": 1
+    },
+    {
+      "section": 2,
+      "attempt": 1,
+      "retry": "Sturz bei Weg nach 12, -44",
+      "position": [
+        11.962114205154863,
+        1.3,
+        -39.770091098893595
+      ]
+    },
+    {
+      "step": "Weg nach 12, -34",
+      "position": [
+        11.991078185746447,
+        1.3,
+        -33.84769234180132
+      ],
+      "coins": 8,
+      "checkpoint": 1
+    },
+    {
+      "step": "Weg nach 12, -38",
+      "position": [
+        11.92853442987773,
+        1.3,
+        -37.888251059917096
+      ],
+      "coins": 8,
+      "checkpoint": 1
+    },
+    {
+      "section": 2,
+      "attempt": 2,
+      "retry": "Sturz bei Weg nach 12, -44",
+      "position": [
+        11.926773327385094,
+        1.3,
+        -40.00624106270486
+      ]
+    },
+    {
+      "step": "Weg nach 12, -34",
+      "position": [
+        11.991078185746447,
+        1.3,
+        -33.84769234180132
+      ],
+      "coins": 8,
+      "checkpoint": 1
+    },
+    {
+      "step": "Weg nach 12, -38",
+      "position": [
+        11.92853442987773,
+        1.3,
+        -37.888251059917096
+      ],
+      "coins": 8,
+      "checkpoint": 1
+    },
+    {
+      "section": 2,
+      "attempt": 3,
+      "retry": "Sturz bei Weg nach 12, -44",
+      "position": [
+        11.926775395880055,
+        1.3,
+        -39.88067473977054
+      ]
+    },
+    {
+      "step": "Weg nach 12, -34",
+      "position": [
+        11.991078185746447,
+        1.3,
+        -33.84769234180132
+      ],
+      "coins": 8,
+      "checkpoint": 1
+    },
+    {
+      "step": "Weg nach 12, -38",
+      "position": [
+        11.92853442987773,
+        1.3,
+        -37.888251059917096
+      ],
+      "coins": 8,
+      "checkpoint": 1
+    },
+    {
+      "step": "Weg nach 12, -44",
+      "position": [
+        12.011083127857942,
+        1.3,
+        -43.96055359943965
+      ],
+      "coins": 9,
+      "checkpoint": 1
+    },
+    {
+      "step": "Weg nach 11.6, -45.7",
+      "position": [
+        11.576317306907548,
+        1.3,
+        -45.566088427560615
+      ],
+      "coins": 9,
+      "checkpoint": 1
+    },
+    {
+      "step": "Sprung nach 9, -49.8",
+      "position": [
+        8.999608570689686,
+        1.65,
+        -49.778932961610515
+      ],
+      "coins": 10,
+      "checkpoint": 1
+    },
+    {
+      "step": "Weg nach 8.43, -50.43",
+      "position": [
+        8.45137860244799,
+        1.65,
+        -50.389200702401254
+      ],
+      "coins": 10,
+      "checkpoint": 1
+    },
+    {
+      "step": "Sprung nach 5, -54.2",
+      "position": [
+        5.036416736796353,
+        2,
+        -54.151686396521086
+      ],
+      "coins": 11,
+      "checkpoint": 1
+    },
+    {
+      "step": "Weg nach 4.7, -55",
+      "position": [
+        4.675094705238169,
+        2,
+        -54.99889897417679
+      ],
+      "coins": 11,
+      "checkpoint": 1
+    },
+    {
+      "step": "Sprung nach 3, -59.2",
+      "position": [
+        2.9128185722890856,
+        2.4,
+        -59.314194612626636
+      ],
+      "coins": 12,
+      "checkpoint": 1
+    },
+    {
+      "step": "Weg nach 3.1, -60",
+      "position": [
+        3.1438395604444924,
+        2.4,
+        -59.922012487177575
+      ],
+      "coins": 12,
+      "checkpoint": 1
+    },
+    {
+      "step": "Sprung nach 4, -64",
+      "position": [
+        3.9906173645275973,
+        2.4,
+        -64.06477859060438
+      ],
+      "coins": 12,
+      "checkpoint": 1
+    },
+    {
+      "step": "Weg nach 4, -67",
+      "position": [
+        3.981091080131988,
+        2.4,
+        -66.96463731022882
+      ],
+      "coins": 13,
+      "checkpoint": 2
+    },
+    {
+      "section": 2,
+      "passed": true,
+      "attempt": 4
+    },
+    {
+      "step": "Weg nach 4, -73",
+      "position": [
+        3.981091048009102,
+        2.4,
+        -72.8187637855936
+      ],
+      "coins": 14,
+      "checkpoint": 2
+    },
+    {
+      "step": "Weg nach 4, -76.5",
+      "position": [
+        3.981091048009102,
+        2.4,
+        -76.339139232393
+      ],
+      "coins": 14,
+      "checkpoint": 2
+    },
+    {
+      "step": "Sprung nach 4, -82",
+      "position": [
+        3.981091048009102,
+        2.4,
+        -81.9542611990448
+      ],
+      "coins": 15,
+      "checkpoint": 2
+    },
+    {
+      "step": "Weg nach 4, -81",
+      "position": [
+        3.981091048009102,
+        2.4,
+        -81.03964887133884
+      ],
+      "coins": 15,
+      "checkpoint": 2
+    },
+    {
+      "step": "Weg nach 4, -85.8",
+      "position": [
+        3.981091048009102,
+        2.4,
+        -85.68951148051707
+      ],
+      "coins": 15,
+      "checkpoint": 2
+    },
+    {
+      "step": "Sprung nach s=>s.platforms.find(p=>p.moving).x, -90.4",
+      "position": [
+        3.66344873705259,
+        2.7,
+        -90.50156970853872
+      ],
+      "coins": 15,
+      "checkpoint": 2
+    },
+    {
+      "step": "Weg nach s=>moving(s)+.3, -91.3",
+      "position": [
+        4.849271797715664,
+        2.7,
+        -91.19134067979064
+      ],
+      "coins": 15,
+      "checkpoint": 2
+    },
+    {
+      "step": "Sprung nach 6, -96",
+      "position": [
+        6.042027731395501,
+        3.2,
+        -95.96365357521437
+      ],
+      "coins": 16,
+      "checkpoint": 2
+    },
+    {
+      "step": "Weg nach 6, -96.8",
+      "position": [
+        5.96876769734322,
+        3.2,
+        -96.6465230957402
+      ],
+      "coins": 16,
+      "checkpoint": 2
+    },
+    {
+      "step": "Sprung nach 6, -100",
+      "position": [
+        5.942757475400067,
+        3.2,
+        -100.14439480776593
+      ],
+      "coins": 17,
+      "checkpoint": 2
+    },
+    {
+      "section": 3,
+      "passed": true,
+      "attempt": 1
+    }
+  ],
+  "input": "Simulierter Gamepad-Stick und Sprungtaste; keine Positionsänderungen",
+  "errors": []
+}

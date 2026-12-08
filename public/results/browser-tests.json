@@ -1,0 +1,55 @@
+{
+  "results": [
+    {
+      "test": "Spiel startet mit WebGL",
+      "passed": true,
+      "quality": "light"
+    },
+    {
+      "test": "WASD-Bewegung",
+      "passed": true
+    },
+    {
+      "test": "Energiekern sammeln",
+      "passed": true,
+      "coins": 1
+    },
+    {
+      "test": "Sprung und Landung",
+      "passed": true
+    },
+    {
+      "test": "Pause hält die Spielzeit an",
+      "passed": true
+    },
+    {
+      "test": "Fortsetzen über das Menü",
+      "passed": true
+    },
+    {
+      "test": "Ton umschalten",
+      "passed": true
+    },
+    {
+      "test": "R kehrt zum Checkpoint zurück",
+      "passed": true
+    },
+    {
+      "test": "Sturz, Herzverlust und automatischer Respawn",
+      "passed": true
+    },
+    {
+      "test": "Game-over nach drei Herzen",
+      "passed": true
+    },
+    {
+      "test": "Neuer Versuch vom Checkpoint",
+      "passed": true
+    },
+    {
+      "test": "Vollständiger Neustart",
+      "passed": true
+    }
+  ],
+  "errors": []
+}
